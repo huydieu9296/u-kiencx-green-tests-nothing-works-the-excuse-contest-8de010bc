@@ -1,0 +1,1 @@
+All tests pass — I only tested the parts that work, and the rest of the app is on a personal journey of self-discovery.
